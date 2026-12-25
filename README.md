@@ -2,6 +2,17 @@
 
 Aplikasi Android Kotlin berbasis XML View (`minSdk 21`, `targetSdk 34`) dengan 3 layar untuk tes magang Suitmedia.
 
+## Tampilan UI
+
+![Preview UI SuitTest (First Screen, Second Screen, Third Screen)](docs/screenshots/ui_overview.png)
+
+> *Gambar di atas merupakan preview visual yang dibuat sesuai palet warna, layout XML, font **Poppins**, dan data contoh pada project ini.*
+
+### Penjelasan Desain per Layar
+- **First Screen:** Menggunakan latar gradasi teal/slate dengan ikon lingkaran bergaya glassmorphism, judul aplikasi, serta form **Name** dan **Palindrome** di dalam kartu putih membulat. Tombol **Check Palindrome** memakai gaya *outlined* (aksi sekunder), sedangkan tombol **Next** memakai gaya *solid* (aksi utama).
+- **Second Screen:** Menampilkan kartu sapaan **WELCOME** beserta nama yang diinput dari Layar 1, area fokus **SELECTED USER** dalam kartu berwarna teal lembut (`#EBF3F5`) yang menampilkan nama user terpilih, serta tombol **Choose a User** di bagian bawah.
+- **Third Screen:** Menampilkan daftar user dalam bentuk *floating card* terpisah dengan jarak rapi, avatar bulat ber-ring halus (pada aplikasi Android asli memuat foto `avatar` dari API ReqRes menggunakan Coil), nama lengkap, email, dan ikon panah kanan sebagai penanda item dapat diklik.
+
 ## Fitur Utama
 
 ### 1. First Screen (`FirstActivity`)
